@@ -377,6 +377,12 @@ Now documented as such rather than as "unused".
   students to add tier 3), but it also means the starter game rarely fills up enough to reach
   game over by normal play.
 
+## Update, 30 Dec 2026: 6000.7.1f1 (Unity 6.7 LTS)
+
+- Upgraded to **Unity 6000.7.1f1** (URP 17.7.0). Compiles with no errors and builds for Windows.
+- **Scripted play-mode run:** objects aim, drop, merge and score. Two TierTwos still give the
+  "No prefab for tier 3" warning, as intended.
+
 ## Status
 
 The Peggle migration these steps describe was **tested in the editor** — it compiled, ran,

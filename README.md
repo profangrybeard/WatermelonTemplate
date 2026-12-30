@@ -27,8 +27,8 @@ Use that guide to verify the scene or to rebuild it if a student breaks theirs.
 
 | | |
 |---|---|
-| Unity | `6000.6.0f1` |
-| Render pipeline | URP 17.6.0, **2D renderer** (`Renderer2DData`) |
+| Unity | `6000.7.1f1` |
+| Render pipeline | URP 17.7.0, **2D renderer** (`Renderer2DData`) |
 | Input | Input System 1.20.0 -- **Active Input Handling is New-only** |
 
 **Two consequences of the URP 2D renderer worth knowing before you build anything:** the

@@ -9,7 +9,7 @@ types (TierZero, TierOne, TierTwo) before students touch any code.
 **Time estimate:** 25-35 minutes
 
 > **Already done in the repo (Oct 2026).** `GameScene.unity` now ships fully built: every
-> step below has been applied and play-tested under Unity 6000.6.0f1. Use this guide to
+> step below has been applied and play-tested under Unity 6000.7.1f1. Use this guide to
 > verify the scene, or to rebuild it from scratch if a copy gets broken.
 
 > **Handing this to students instead?** [STUDENT_SCENE_BUILD.md](STUDENT_SCENE_BUILD.md)
@@ -24,8 +24,8 @@ types (TierZero, TierOne, TierTwo) before students touch any code.
 
 | Setting | Value | Where |
 |---|---|---|
-| Unity version | `6000.6.0f1` | `ProjectSettings/ProjectVersion.txt` |
-| Render pipeline | URP 17.6.0, **2D renderer** (`Renderer2DData`) | `Assets/_Project/Render/` |
+| Unity version | `6000.7.1f1` | `ProjectSettings/ProjectVersion.txt` |
+| Render pipeline | URP 17.7.0, **2D renderer** (`Renderer2DData`) | `Assets/_Project/Render/` |
 | Active Input Handling | **Input System Package (New)** only | Player settings |
 | Input System | 1.20.0 | `Packages/manifest.json` |
 
@@ -41,7 +41,7 @@ setting doing its job; see `Docs/TROUBLESHOOTING.md` issues 15 and 16.
 
 1. Open Unity Hub
 2. Click **Open** and navigate to the project folder
-3. Unity 6000.6.0f1 should be selected (or your matching version)
+3. Unity 6000.7.1f1 should be selected (or your matching version)
 4. Open the project — it will compile the scripts automatically
 5. Open `Assets/_Project/Scenes/GameScene.unity`
 
